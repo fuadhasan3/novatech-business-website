@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NovaTech builds responsive, modern websites for growing businesses.">
+  <title>NovaTech | Modern Web Experiences</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="NovaTech home"><span class="logo-mark">N</span> NovaTech</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Get Started <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">BUILDING DIGITAL SOLUTIONS</p>
+          <h1>We Build Modern<br><span>Web Experiences</span></h1>
+          <p class="hero-text">NovaTech is a creative web development agency focused on building fast, responsive and user-friendly websites for businesses of all sizes.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">Get Started <span aria-hidden="true">→</span></a>
+            <a class="button button-outline" href="#services">Our Services</a>
+          </div>
+          <div class="hero-proof"><span class="proof-dot"></span> Thoughtful design. Reliable code. Real results.</div>
+        </div>
+        <div class="hero-visual" role="img" aria-label="Illustration of a developer workstation">
+          <div class="visual-window">
+            <div class="window-bar"><i></i><i></i><i></i><span>novatech.dev</span></div>
+            <div class="code-lines">
+              <p><span class="code-purple">const</span> <span class="code-blue">digitalFuture</span> = () =&gt; {</p>
+              <p class="indent"><span class="code-purple">return</span> {</p>
+              <p class="indent2"><span class="code-green">design</span>: <span class="code-yellow">'beautiful'</span>,</p>
+              <p class="indent2"><span class="code-green">experience</span>: <span class="code-yellow">'seamless'</span>,</p>
+              <p class="indent2"><span class="code-green">performance</span>: <span class="code-yellow">'fast'</span></p>
+              <p class="indent">};</p><p>};</p>
+            </div>
+            <div class="visual-status"><span></span> Building something great</div>
+          </div>
+          <div class="floating-card"><span class="floating-icon">✦</span><div><strong>Clean code</strong><small>Made to scale</small></div></div>
+          <div class="visual-orb orb-one"></div><div class="visual-orb orb-two"></div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>DESIGN</span><span class="hero-line"></span><span>DEVELOP</span><span class="hero-line"></span><span>DELIVER</span></div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">OUR SERVICES</p>
+          <h2>What We <span>Do</span></h2>
+          <p>We provide a wide range of web development services to help your business grow online.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card"><div class="service-icon blue">⌘</div><h3>Web Development</h3><p>Custom websites and web applications built with modern technologies.</p><a href="#contact" aria-label="Ask about web development">Learn more <span>↗</span></a></article>
+          <article class="service-card"><div class="service-icon teal">▣</div><h3>Responsive Design</h3><p>Pixel-perfect experiences that look great on phones, tablets and desktops.</p><a href="#contact" aria-label="Ask about responsive design">Learn more <span>↗</span></a></article>
+          <article class="service-card"><div class="service-icon violet">✧</div><h3>UI/UX Design</h3><p>User-centered interfaces designed to make every interaction feel natural.</p><a href="#contact" aria-label="Ask about UI UX design">Learn more <span>↗</span></a></article>
+          <article class="service-card"><div class="service-icon orange">☁</div><h3>Deployment & Support</h3><p>Reliable hosting setup, deployment guidance and ongoing improvements.</p><a href="#contact" aria-label="Ask about deployment and support">Learn more <span>↗</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-art">
+          <div class="about-art-top"><span class="mini-badge">OUR APPROACH</span><span class="mini-dots">● ● ●</span></div>
+          <div class="about-art-content"><div class="big-bracket">{ }</div><p>Ideas into<br><strong>experiences.</strong></p><div class="art-spark">✦</div></div>
+          <div class="about-art-footer"><span>PLAN</span><span>BUILD</span><span>IMPROVE</span></div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">ABOUT NOVATECH</p><h2>Your Vision,<br><span>Our Code</span></h2>
+          <p>We are a team of curious developers and designers committed to delivering thoughtful web solutions. With a focus on clean code, modern design and usability, we help turn ideas into digital experiences.</p>
+          <ul class="check-list"><li>Modern technologies and responsive layouts</li><li>Readable, maintainable code</li><li>Careful attention to user experience</li><li>A collaborative, improvement-focused process</li></ul>
+          <a class="text-link" href="#portfolio">Explore our work <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section portfolio-section" id="portfolio">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">SELECTED CONCEPTS</p><h2>Featured <span>Projects</span></h2>
+          <p>A few sample concepts showing how design and front-end development can work together.</p>
+        </div>
+        <div class="portfolio-grid">
+          <article class="project-card"><div class="project-preview dashboard-preview"><div class="preview-sidebar"><b>◈</b><i></i><i></i><i></i><i></i></div><div class="preview-main"><div class="preview-top"></div><div class="metric-row"><span></span><span></span><span></span></div><div class="chart"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div></div></div><div class="project-info"><div><h3>Business Dashboard</h3><p>Analytics · Dashboard UI</p></div><span class="project-number">01</span></div></article>
+          <article class="project-card"><div class="project-preview landing-preview"><span class="preview-tag">GROW YOUR BUSINESS</span><strong>Make your<br>next move.</strong><span class="preview-button"></span><div class="landing-orb"></div></div><div class="project-info"><div><h3>Startup Landing Page</h3><p>Landing page · Responsive UI</p></div><span class="project-number">02</span></div></article>
+          <article class="project-card"><div class="project-preview task-preview"><div class="task-head">My Tasks <span>＋</span></div><div class="task-line"><i></i><span></span><b></b></div><div class="task-line"><i></i><span></span><b></b></div><div class="task-line"><i></i><span></span><b></b></div><div class="task-line"><i></i><span></span><b></b></div></div><div class="project-info"><div><h3>Task Management App</h3><p>Productivity · App UI</p></div><span class="project-number">03</span></div></article>
+        </div>
+        <p class="portfolio-note">Note: These are illustrative portfolio concepts, not completed client projects.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy"><p class="eyebrow">GET IN TOUCH</p><h2>Let's Work<br><span>Together</span></h2><p>Have a project in mind? We'd love to hear from you. Send us a message and we'll get back to you soon.</p>
+          <div class="contact-detail"><span class="detail-icon">✉</span><div><small>Email</small><strong>hello@novatech.example</strong></div></div>
+          <div class="contact-detail"><span class="detail-icon">⌖</span><div><small>Location</small><strong>Bangladesh · Working worldwide</strong></div></div>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row"><label>Full Name<input type="text" name="name" placeholder="Your name" required minlength="2"></label><label>Email Address<input type="email" name="email" placeholder="you@example.com" required></label></div>
+          <label>Subject<input type="text" name="subject" placeholder="How can we help?" required></label>
+          <label>Message<textarea name="message" rows="5" placeholder="Tell us a little about your project..." required minlength="10"></textarea></label>
+          <button class="button button-primary submit-button" type="submit">Send Message <span>→</span></button>
+          <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+          <p class="form-disclaimer">Demo form: validation works in your browser, but messages are not sent to a server.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="logo footer-logo" href="#home"><span class="logo-mark">N</span> NovaTech</a><p>Build. Innovate. Grow.</p><div class="footer-links"><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></div><small>© <span id="year"></span> NovaTech. Demo portfolio project.</small></div></footer>
+</body>
+</html>
